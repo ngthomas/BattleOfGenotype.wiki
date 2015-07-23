@@ -4,7 +4,7 @@
 # Installation
 The RNFtools are installed in the `megabox` server.
 
-Pre-requsite:
+ prerequisite:
  * Python 3.2+ [checked] `python3 --version`
  The current `python` is initially soft linked to python2.7 so that it is necessary to relink it.
 ```
@@ -27,5 +27,4 @@ sudo ./install.sh
 tng@swc-megabox-dt:~/src/rnftools$ pwd
 /home/tng/src/rnftools
 ```
-
 
